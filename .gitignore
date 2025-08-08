@@ -1,0 +1,13 @@
+uploads/
+cache/
+upgrade/
+*.log
+*.sql
+.env
+node_modules/
+vendor/
+# If you’re repo-ing from wp-content level, ignore core folders:
+../wp-admin/
+../wp-includes/
+../index.php
+../wp-config.php
